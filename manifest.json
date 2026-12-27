@@ -1,0 +1,15 @@
+{
+  "name": "Pixora",
+  "short_name": "Pixora",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff7f8",
+  "theme_color": "#db2777",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
