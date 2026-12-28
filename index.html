@@ -340,9 +340,9 @@ const TOOLS=[
    how:['Take a photo or choose one. A 35 × 45 mm box appears on it.','Drag the box onto the face and pull its corner to resize it.','Tap <b>Remove background</b>, then pick a colour or a gallery image.','Tap <b>Create single photo</b>, or <b>Create print sheet</b> for several copies.']}
 ];
 const svg=(p,s)=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>';
-const LOGO='<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9.5 17V7.5h3.2a3 3 0 0 1 0 6H9.5"/>';
-['abLogo','menuLogo'].forEach(i=>$(i).innerHTML=svg(LOGO,26));
-$('aboutLogo').innerHTML=svg(LOGO,48);
+const appIcon = '<img src="icon.png" alt="Pixora" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;">';
+['abLogo','menuLogo'].forEach(i => $(i).innerHTML = appIcon);
+$('aboutLogo').innerHTML = appIcon;
 $('toolCount').textContent=TOOLS.length+' tools';
 TOOLS.forEach(t=>{
   const b=document.createElement('button'); b.type='button'; b.className='tool';
